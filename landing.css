@@ -1,370 +1,367 @@
 body {
-    font-family: Verdana;
-    font-size: large;
-    margin: 0;
+  font-family: Verdana;
+  font-size: large;
+  margin: 0;
 }
 
 header {
-    background-color: rgb(167, 22, 22);
-    
-    width: 100%;
-    height: 55px;
-
-    align-content: center;
+  height: 5vh;
+  background-color: #e0e0e0;
+  width: 95%;
+  border-radius: 20px;
+  padding: 5px;
+  margin: 10px auto;
+  box-shadow: #e0e0e0 2px 2px 10px;
+  color: black;
+  margin-bottom: 15px;
 }
 
 .header_nav {
-    width: 60%;
-    margin: auto;
-
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+  color: black;
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+  justify-content: space-around;
 }
 
 .header_item {
-    width: 10%;
-    text-align: center;
-    align-content: center;
+  text-align: center;
 }
 
 a.header_link {
-    color: rgb(253, 211, 172);
-    text-decoration: none;
+  color: black;
+  text-decoration: none;
 }
 
 .section {
-    width: 100%;
-    min-height: 700px;
-    background-color: #fdfbd4;
+  width: 80%;
+  margin: auto;
+  min-height: 700px;
+  background-color: #fdfbd4;
 }
 
 #hero {
-    min-height: 700px;
-    height: 700px;
-
-    background-image: url("section-images/heroTransparent.png");
-    background-size: cover;
+  background-image: url("section-images/heroTransparent.png");
+  border-radius: 60px;
+  background-size: cover;
 }
 
 .caja_hero {
-    width: 90%;
-    height: 100%;
-    margin-right: 10%;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: end;
-}
-
-.hero_texto {
-    width: 60%;
-    height: 30%;
-
-    font-size: 36px;
-    font-style: italic;
-    text-shadow: rgb(255, 150, 51) 0 0 10px;
-    text-align: right;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 #value_proposition {
-    background-color: rgb(255, 150, 51);
-    height: 700px;
-
-    align-content: center;
-
-    text-shadow: #ffffff 1px 1px 3px;
+  background-color: white;
+  gap: 20px;
+  align-content: center;
 }
 
 .caja_value_proposition {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 90%;
-    height: 80%;
-    margin: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 80%;
+  margin: auto;
 }
 
 #caja_value_proposition_izquierda {
-    display: flex;
-    flex-direction: column;
-    width: 60%;
-    height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  box-shadow: #e0e0e0 2px 2px 10px;
+  width: 60%;
+  height: 100%;
 }
 
 #value_proposition_nombre {
-    font-family: 'ink free';
-    font-weight: bolder;
-    font-size: 80px;
-    margin-left: 10%;
-    align-content: center;
-    height: 20%;
+  font-family: "ink free";
+  font-weight: bolder;
+  font-size: 80px;
+  margin-left: 10%;
+  align-content: center;
+  height: 20%;
 }
 
 #value_proposition_texto {
-    text-align: justify;
-    height: 80%;
+  text-align: justify;
+  height: 80%;
 }
 
 #caja_value_proposition_derecha {
-    width: 38%;
-    height: 100%;
+  width: 38%;
+  height: 100%;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+#caja_value_proposition_derecha img {
+  border-radius: 20px;
 }
 
 #features {
-    min-height: 700px;
-    height: 700px;
+  min-height: 700px;
+  height: 700px;
 
-    align-content: center;
+  align-content: center;
 
-    text-shadow: rgb(255, 169, 88) 1px 1px 3px;
+  text-shadow: rgb(255, 169, 88) 1px 1px 3px;
 }
 
 .caja_features {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 90%;
-    height: 90%;
-    margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 90%;
+  height: 90%;
+  margin: auto;
 }
 
 #caja_features_arriba {
-    width: 100%;
-    height: 30%;
-    text-align: center;
-    align-content: center;
-    margin: auto;
+  width: 100%;
+  height: 30%;
+  text-align: center;
+  align-content: center;
+  margin: auto;
 }
 
 #caja_features_abajo {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    align-self: center;
-    width: 100%;
-    height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-self: center;
+  width: 100%;
+  height: 100%;
 }
 
 .item_features {
-    display: flex;
-    flex-direction: column;
-    width: 30%;
-    height: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  height: 100%;
 }
 
 .features_imagen {
-    height: 50%;
-    border-radius: 20px;
+  height: 50%;
+  border-radius: 20px;
 }
 
 #features_tienda {
-    background-image: url("section-images/tienda.jpg");
-    background-size: cover;
+  background-image: url("section-images/tienda.jpg");
+  background-size: cover;
 }
 
 #features_zonajuego {
-    background-image: url("section-images/zonajuego.jpg");
-    background-size: cover;
+  background-image: url("section-images/zonajuego.jpg");
+  background-size: cover;
 }
 
 #features_tablon {
-    background-image: url("section-images/tablon.jpeg");
-    background-size: cover;
+  background-image: url("section-images/tablon.jpeg");
+  background-size: cover;
 }
 
 .features_texto {
-    height: 50%;
-    text-align: center;
+  height: 50%;
+  text-align: center;
 }
 
 .features_texto_header {
-    margin: 10px auto;
-    align-content: center;
+  margin: 10px auto;
+  align-content: center;
 }
 
 #brands {
-    background-color: rgb(255, 150, 51);
-    min-height: 350px;
-    height: 350px;
-    align-content: center;
+  background-color: rgb(255, 150, 51);
+  min-height: 350px;
+  height: 350px;
+  align-content: center;
 }
 
 .caja_brands {
-    width: 75%;
-    height: 100%;
-    margin: auto;
-    
-    display: grid;
-    grid-template: repeat(2, 1fr) / repeat(4, 1fr);
-    justify-items: center;
-    align-items: center;
+  width: 75%;
+  height: 100%;
+  margin: auto;
+
+  display: grid;
+  grid-template: repeat(2, 1fr) / repeat(4, 1fr);
+  justify-items: center;
+  align-items: center;
 }
 
 .caja_brands_logo {
-    width: 200px;
-    height: 165px;
+  width: 200px;
+  height: 165px;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 #how_it_works {
-    min-height: 600px;
-    height: 500px;
+  min-height: 600px;
+  height: 500px;
 
-    align-content: center;
+  align-content: center;
 
-    text-shadow: rgb(255, 169, 88) 1px 1px 3px;
+  text-shadow: rgb(255, 169, 88) 1px 1px 3px;
 }
 
 .caja_how_it_works {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 80%;
-    height: 80%;
-    margin: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 80%;
+  height: 80%;
+  margin: auto;
 }
 
 #caja_how_it_works_derecha {
-    display: flex;
-    flex-direction: column;
-    width: 60%;
-    height: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  height: 100%;
 }
 
 #caja_how_it_works_izquierda {
-    width: 35%;
-    height: 100%;
+  width: 35%;
+  height: 100%;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 #how_it_works_header {
-    text-align: center;
+  text-align: center;
 }
 
 .how_it_works_texto {
-    text-align: justify;
+  text-align: justify;
 }
 
 #call_to_action {
-    background-color: rgb(255, 150, 51);
-    min-height: 600px;
-    height: 500px;
+  background-color: rgb(255, 150, 51);
+  min-height: 600px;
+  height: 500px;
 
-    align-content: center;
+  align-content: center;
 
-    text-shadow: #ffffff 1px 1px 3px;
+  text-shadow: #ffffff 1px 1px 3px;
 }
 
 .caja_call_to_action {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 80%;
-    height: 80%;
-    margin: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 80%;
+  height: 80%;
+  margin: auto;
 }
 
 #caja_call_to_action_izquierda {
-    display: flex;
-    flex-direction: column;
-    width: 35%;
-    height: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 35%;
+  height: 100%;
 }
 
 #caja_call_to_action_derecha {
-    width: 60%;
-    height: 100%;
-    border-radius: 10px;
+  width: 60%;
+  height: 100%;
+  border-radius: 10px;
 
-    background-image: url("section-images/mapa.png");
-    background-size: cover;
+  background-image: url("section-images/mapa.png");
+  background-size: cover;
 }
 
 #call_to_action_header {
-    text-align: center;
+  text-align: center;
 }
 
 .call_to_action_texto {
-    text-align: justify;
+  text-align: justify;
 }
 
 .call_to_action_datos {
-    height: 100%;
+  height: 100%;
 
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
 }
 
 .horarios_caja {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .texto_horarios {
-    margin-top: 0;
+  margin-top: 0;
 }
 
 .horarios_grid {
-    width: 80%;
+  width: 80%;
 
-    display: grid;
-    grid-template-areas: 
-        "row1 row1"
-        "row2left row2right"
-        "row3 row3"
-        "row4 row4";
-    gap: 3px;
+  display: grid;
+  grid-template-areas:
+    "row1 row1"
+    "row2left row2right"
+    "row3 row3"
+    "row4 row4";
+  gap: 3px;
 }
 
-.row1 {grid-area: row1;}
-.row2left {grid-area: row2left;}
-.row2right {grid-area: row2right;}
-.row3 {grid-area: row3;}
-.row4 {grid-area: row4;}
+.row1 {
+  grid-area: row1;
+}
+.row2left {
+  grid-area: row2left;
+}
+.row2right {
+  grid-area: row2right;
+}
+.row3 {
+  grid-area: row3;
+}
+.row4 {
+  grid-area: row4;
+}
 
 footer {
-    background-color: black;
-    width: 100%;
-    height: 280px;
+  background-color: black;
+  width: 100%;
+  height: 280px;
 }
 
 .caja_footer {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    width: 70%;
-    height: 100%;
-    margin: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%;
+  height: 100%;
+  margin: auto;
 }
 
 .footer_item {
-    color: white;
-    width: 48%;
-    height: 90%;
+  color: white;
+  width: 48%;
+  height: 90%;
 }
 
 #footer_header {
-    margin-bottom: 8%;
+  margin-bottom: 8%;
 }
 
 #contacto_derecha {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    gap: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
 }
